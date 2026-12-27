@@ -1,0 +1,14 @@
+name = "Heli"
+url = "https://getheli.ru"
+kind = "relay"
+openai_compatible = true
+providers = ["openai", "anthropic", "google", "deepseek", "qwen", "mistral"]
+open_source = false
+self_hostable = false
+pricing = "freemium"
+operator = "Индивидуальный предприниматель Нагай Виталий Витальевич"
+terms_url = "https://getheli.ru/legal/terms"
+pricing_url = "https://getheli.ru/pricing"
+blurb = "OpenAI-compatible relay for chat, image, video and audio models from several providers, paid in rubles."
+pick_when = "You want one OpenAI-compatible key for models from several providers and payment in rubles."
+maintainer = false
