@@ -46,7 +46,7 @@ Gateways you run yourself: one API in front of many model providers, with keys, 
 Gateways run as a service by a named company. You keep your own provider keys or buy through them.
 
 - [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) - Hosted gateway with caching, rate limits, logs and fallbacks in front of your provider keys. Pick it when you already use Cloudflare and want logs and caching without a server. closed source, OpenAI-compatible, freemium, operated by Cloudflare, Inc.
-- [MartLLM](https://martllm.com) - Open model market for chat, image, video and speech that quotes the hard maximum cost of a request. Pick it when you need media generation inside a known per-request cost ceiling. closed source, OpenAI-compatible, paid, operated by MartLLM, Inc.
+- [MartLLM](https://martllm.com) - Marketplace where sellers compete on price for text, image, video and audio models behind one key. Pick it when you want the cheapest live offer on a model and a price quote before the request runs. closed source, OpenAI-compatible, paid, operated by MartLLM, Inc.
 - [Portkey](https://portkey.ai) - Hosted version of the Portkey gateway with observability, prompt management and guardrails. Pick it when you want the Portkey gateway plus logs and governance without hosting it. closed source, OpenAI-compatible, freemium, operated by Portkey, Inc.
 - [Vercel AI Gateway](https://vercel.com/ai-gateway) - Hosted gateway with one key for many providers, budgets, fallbacks and usage tracking. Pick it when you deploy on Vercel or use the AI SDK. closed source, OpenAI-compatible, freemium, operated by Vercel Inc.
 

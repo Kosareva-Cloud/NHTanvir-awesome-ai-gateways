@@ -263,7 +263,7 @@
       "slug": "martllm",
       "name": "MartLLM",
       "url": "https://martllm.com",
-      "repo": "https://github.com/AL-Global-Org/martllm",
+      "repo": null,
       "kind": "hosted-gateway",
       "openai_compatible": true,
       "providers": [
@@ -271,8 +271,9 @@
         "anthropic",
         "google",
         "deepseek",
-        "kling",
-        "elevenlabs"
+        "alibaba",
+        "minimax",
+        "black-forest-labs"
       ],
       "open_source": false,
       "license": null,
@@ -280,11 +281,11 @@
       "pricing": "paid",
       "operator": "MartLLM, Inc.",
       "terms_url": "https://martllm.com/terms",
-      "pricing_url": "https://martllm.com/pricing",
+      "pricing_url": "https://martllm.com/llm-api-pricing",
       "maintainer": false,
       "health": "unchecked",
-      "blurb": "Open model market for chat, image, video and speech that quotes the hard maximum cost of a request.",
-      "pick_when": "You need media generation inside a known per-request cost ceiling."
+      "blurb": "Marketplace where sellers compete on price for text, image, video and audio models behind one key.",
+      "pick_when": "You want the cheapest live offer on a model and a price quote before the request runs."
     },
     {
       "slug": "new-api",
