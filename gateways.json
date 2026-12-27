@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-21",
-  "count": 19,
+  "count": 20,
   "gateways": [
     {
       "slug": "ai-panel",
@@ -129,6 +129,33 @@
       "health": "ok",
       "blurb": "Hosted gateway with caching, rate limits, logs and fallbacks in front of your provider keys.",
       "pick_when": "You already use Cloudflare and want logs and caching without a server."
+    },
+    {
+      "slug": "heli",
+      "name": "Heli",
+      "url": "https://getheli.ru",
+      "repo": null,
+      "kind": "relay",
+      "openai_compatible": true,
+      "providers": [
+        "openai",
+        "anthropic",
+        "google",
+        "deepseek",
+        "qwen",
+        "mistral"
+      ],
+      "open_source": false,
+      "license": null,
+      "self_hostable": false,
+      "pricing": "freemium",
+      "operator": "Индивидуальный предприниматель Нагай Виталий Витальевич",
+      "terms_url": "https://getheli.ru/legal/terms",
+      "pricing_url": "https://getheli.ru/pricing",
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "OpenAI-compatible relay for chat, image, video and audio models from several providers, paid in rubles.",
+      "pick_when": "You want one OpenAI-compatible key for models from several providers and payment in rubles."
     },
     {
       "slug": "higress",
